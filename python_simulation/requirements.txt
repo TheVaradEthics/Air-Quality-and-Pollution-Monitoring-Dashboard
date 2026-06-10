@@ -1,0 +1,8 @@
+requests
+time
+express
+cors
+body-parser
+axios
+recharts
+lucide-react
